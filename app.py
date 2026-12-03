@@ -2,6 +2,7 @@ import streamlit as st
 import streamlit.components.v1 as components
 import json
 from deep_translator import MyMemoryTranslator
+import time
 
 st.set_page_config(
     page_title="Translator",
@@ -50,7 +51,7 @@ if st.button("Translate Your Text", use_container_width=True):
             })
 
             st.success("Converting text sucessfull....")
-
+            time.sleep(1)
         except Exception as e:
             st.error("Converting Text Falid Please Try Again")
             st.caption(str(e))
